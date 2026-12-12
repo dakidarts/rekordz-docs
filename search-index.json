@@ -1,0 +1,56 @@
+[
+  {
+    "title": "Rekordz Documentation",
+    "url": "index.html",
+    "description": "The complete Django platform for independent record labels: CMS, commerce, services, email and a staff console.",
+    "type": "Chapter"
+  },
+  {
+    "title": "Features",
+    "url": "features.html",
+    "description": "Everything the Rekordz platform does: CMS, commerce, services, email, support, analytics, licensing and a shared console.",
+    "type": "Chapter"
+  },
+  {
+    "title": "Installation",
+    "url": "installation.html",
+    "description": "Install Rekordz on a fresh server: Python, database, environment, migrations, seed, static files and first login.",
+    "type": "Chapter"
+  },
+  {
+    "title": "Configuration",
+    "url": "configuration.html",
+    "description": "Configure Rekordz without touching code: identity, theme tokens, languages, SEO, social links, payments, sign-in providers and storage.",
+    "type": "Chapter"
+  },
+  {
+    "title": "Content Studio",
+    "url": "content-studio.html",
+    "description": "Use the three-pane Rekordz Studio: layers and library, responsive preview, schema inspector, drafts, revisions, locks and translations.",
+    "type": "Chapter"
+  },
+  {
+    "title": "Commerce and Email",
+    "url": "commerce-email.html",
+    "description": "Run the Rekordz shop and mailing list: carts, orders, Stripe, PayPal, Flutterwave v4, webhooks, lists, templates and campaigns.",
+    "type": "Chapter"
+  },
+  {
+    "title": "Operations",
+    "url": "operations.html",
+    "description": "The Rekordz service workspace, support desk, banners, notifications, analytics and search.",
+    "type": "Chapter"
+  },
+  {
+    "title": "Deployment and Licensing",
+    "url": "deployment-licensing.html",
+    "description": "Deploy Rekordz with Gunicorn and Nginx, understand the three editions, LicenseHub enforcement, the read-only demo and distribution builds.",
+    "type": "Chapter"
+  },
+  {
+    "title": "Reference",
+    "url": "reference.html",
+    "description": "Rekordz route map, management commands, models, environment variables and project file map.",
+    "type": "Chapter"
+  }
+]
