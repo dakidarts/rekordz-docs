@@ -12,11 +12,11 @@
   <a href="https://demo-rekordz.dakidarts.com"><img src="https://img.shields.io/badge/demo-live-000000?style=flat-square" alt="Live demo"></a>
   <img src="https://img.shields.io/badge/Django-5.2-000000?style=flat-square" alt="Django 5.2">
   <img src="https://img.shields.io/badge/Python-3.11%2B-000000?style=flat-square" alt="Python 3.11+">
-  <img src="https://img.shields.io/badge/tests-380%2B%20passing-000000?style=flat-square" alt="Tests passing">
+  <img src="https://img.shields.io/badge/tests-402%20passing-000000?style=flat-square" alt="Tests passing">
   <img src="https://img.shields.io/badge/chapters-9-000000?style=flat-square" alt="Nine chapters">
-  <img src="https://img.shields.io/badge/screenshots-34-000000?style=flat-square" alt="34 screenshots">
+  <img src="https://img.shields.io/badge/screenshots-33-000000?style=flat-square" alt="33 screenshots">
   <img src="https://img.shields.io/badge/locales-6-000000?style=flat-square" alt="Six locales">
-  <img src="https://img.shields.io/badge/editions-Dakidarts%20%2F%20Codester%20%2F%20Demo-000000?style=flat-square" alt="Three editions">
+  <img src="https://img.shields.io/badge/edition-Codester%20marketplace-000000?style=flat-square" alt="Codester marketplace edition">
   <img src="https://img.shields.io/badge/license-Commercial-000000?style=flat-square" alt="Commercial license">
 </p>
 
@@ -44,8 +44,8 @@ This repository is the published buyer manual. Every chapter is generated from t
 | **Commerce &amp; payments** | Carts, variants, coupons, tax/shipping zones, multi-currency with zero-decimal handling, orders, invoices, packing slips, digital entitlements, verified reviews, Stripe Checkout, PayPal Orders, Flutterwave v4 and signed/idempotent webhooks with refunds. |
 | **Services workspace** | Inquiry → engagement → versioned proposal → milestones → private deliverables → billable time → invoices, plus a tokenized client portal with approvals and downloads. |
 | **Customer account** | Rich account hub with profile photo upload, left navigation, overview stats, orders, downloads, saved addresses, notifications/preferences, security, live sessions and data export/closure. |
-| **Staff console** | Overview, analytics, catalogue, pages, media, orders, service desk, support, audience, email, campaigns, banners, notifications, users, settings, license, health and audit log — themed in both dark and light modes. |
-| **Platform** | Dynamic brand/theme/i18n tokens, six hand-written locales including Arabic RTL, allauth with 2FA/passkeys, role-gated console, LicenseHub editions and automated tests. |
+| **Staff console** | Overview, analytics, catalogue, pages, media, orders, service desk, support, audience, email, campaigns, banners, notifications, users, settings, health and audit log — themed in both dark and light modes. |
+| **Platform** | Dynamic brand/theme/i18n tokens, six hand-written locales including Arabic RTL, allauth with 2FA/passkeys, role-gated console and automated tests. |
 
 ## New in this release
 
@@ -68,7 +68,7 @@ This repository is the published buyer manual. Every chapter is generated from t
 | 05 | [Content Studio](content-studio.html) | Sections, left rail, SEO, drafts, preview, revisions and publishing |
 | 06 | [Commerce &amp; email](commerce-email.html) | Shop, payments, refunds, Email Studio, newsletter and campaigns |
 | 07 | [Operations](operations.html) | Services, support, Banner Studio, media CDN, analytics and search |
-| 08 | [Deploy &amp; licensing](deployment-licensing.html) | VPS, Nginx, editions and distribution builds |
+| 08 | [Deploy &amp; delivery](deployment-licensing.html) | VPS, Nginx, storage and the source archive |
 | 09 | [Reference](reference.html) | Routes, commands, models and environment variables |
 
 ## Screenshots
@@ -108,7 +108,7 @@ This repository is the published buyer manual. Every chapter is generated from t
   </tr>
 </table>
 
-The complete set of 34 captures lives in [`assets/screens/`](assets/screens/).
+The complete set of 33 captures lives in [`assets/screens/`](assets/screens/).
 
 ## Repository layout
 
@@ -156,15 +156,13 @@ git add -A && git commit -m "Refresh buyer docs" && git push
 
 | Edition | Behaviour |
 | --- | --- |
-| **Dakidarts** | Direct-sale edition with LicenseHub verification and a pinned Ed25519 trust anchor. Console and writes require a current certificate; public reads stay open. |
-| **Codester** | Marketplace edition with the Dakidarts licensing client pruned. The Codester marketplace licence applies. |
-| **Demo** | Internal read-only preview; every unsafe request is refused for every user, including the owner. |
+| **Codester marketplace** | Complete source build with every feature enabled — no license server, no key screen and no phone-home. The Codester marketplace licence applies. |
+| **Public demo** | Read-only preview at demo-rekordz.dakidarts.com; every unsafe request is refused. Install locally to try write flows. |
 
 ## Related
 
 - **Live demo:** [demo-rekordz.dakidarts.com](https://demo-rekordz.dakidarts.com)
-- **Marketplace:** [Codester / Dakidarts](https://www.codester.com/dakidarts/)
-- **Storefront:** [dakidarts.com](https://dakidarts.com)
+- **Marketplace:** [Codester listing](https://www.codester.com/dakidarts/)
 
 ## Credits
 

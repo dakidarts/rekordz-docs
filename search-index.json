@@ -8,7 +8,7 @@
   {
     "title": "Features",
     "url": "features.html",
-    "description": "Everything the Rekordz platform does: CMS, commerce, services, email, support, analytics, licensing and a shared console.",
+    "description": "Everything the Rekordz platform does: CMS, commerce, services, email, support, analytics and a shared console.",
     "type": "Chapter"
   },
   {
@@ -42,9 +42,9 @@
     "type": "Chapter"
   },
   {
-    "title": "Deployment and Licensing",
+    "title": "Deployment and Editions",
     "url": "deployment-licensing.html",
-    "description": "Deploy Rekordz with Gunicorn and Nginx, understand the three editions, LicenseHub enforcement, the read-only demo and distribution builds.",
+    "description": "Deploy Rekordz with Gunicorn and Nginx, configure PostgreSQL, S3 + CloudFront, and understand the marketplace source build and read-only demo.",
     "type": "Chapter"
   },
   {
