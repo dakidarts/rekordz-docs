@@ -12,7 +12,7 @@
   <a href="https://demo-rekordz.dakidarts.com"><img src="https://img.shields.io/badge/demo-live-000000?style=flat-square" alt="Live demo"></a>
   <img src="https://img.shields.io/badge/Django-5.2-000000?style=flat-square" alt="Django 5.2">
   <img src="https://img.shields.io/badge/Python-3.11%2B-000000?style=flat-square" alt="Python 3.11+">
-  <img src="https://img.shields.io/badge/tests-402%20passing-000000?style=flat-square" alt="Tests passing">
+  <img src="https://img.shields.io/badge/tests-403%20passing-000000?style=flat-square" alt="Tests passing">
   <img src="https://img.shields.io/badge/chapters-9-000000?style=flat-square" alt="Nine chapters">
   <img src="https://img.shields.io/badge/screenshots-33-000000?style=flat-square" alt="33 screenshots">
   <img src="https://img.shields.io/badge/locales-6-000000?style=flat-square" alt="Six locales">
