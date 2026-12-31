@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  <a href="https://rekordz.dakidarts.com"><img src="https://img.shields.io/badge/docs-rekordz.dakidarts.com-000000?style=flat-square" alt="Documentation site"></a>
+  <a href="https://rekordz-docs.pages.dev"><img src="https://img.shields.io/badge/docs-rekordz-docs.pages.dev-000000?style=flat-square" alt="Documentation site"></a>
   <a href="https://demo-rekordz.dakidarts.com"><img src="https://img.shields.io/badge/demo-live-000000?style=flat-square" alt="Live demo"></a>
   <img src="https://img.shields.io/badge/Django-5.2-000000?style=flat-square" alt="Django 5.2">
   <img src="https://img.shields.io/badge/Python-3.11%2B-000000?style=flat-square" alt="Python 3.11+">
